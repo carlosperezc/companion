@@ -1,5 +1,6 @@
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { CUSTOM_FONTS } from '@companion-app/shared/Graphics/Fonts.js'
 import { isPackaged } from '../Resources/Util.js'
 
 export interface FontDefinition {
@@ -34,4 +35,5 @@ export const FONT_DEFINITIONS = [
 	{ pathOnDisk: generateFontUrl('NotoSansKR-Regular.ttf'), name: 'Companion-korean' },
 	{ pathOnDisk: generateFontUrl('NotoColorEmoji-compat.ttf'), name: 'Companion-emoji' },
 	{ pathOnDisk: generateFontUrl('pf_tempesta_seven.ttf'), name: '5x7' },
+	...CUSTOM_FONTS.map((font) => ({ pathOnDisk: generateFontUrl(font.filename), name: font.family })),
 ]

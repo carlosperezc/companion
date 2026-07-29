@@ -6,6 +6,7 @@ import type {
 	ButtonGraphicsTextElement,
 } from '../Model/StyleLayersModel.js'
 import { ButtonGraphicsDecorationType, ButtonGraphicsShowStatusIcons } from '../Model/StyleModel.js'
+import { CUSTOM_FONTS } from './Fonts.js'
 
 /**
  * Default font size (as a percentage of canvas height) used when "shrink to fit" is enabled.
@@ -162,6 +163,7 @@ export const textElementSchema: ElementSchemaSection[] = [
 				choices: [
 					{ id: 'companion-sans', label: 'Default' },
 					{ id: 'companion-mono', label: 'Monospace' },
+					...CUSTOM_FONTS.map((font) => ({ id: font.id, label: font.label })),
 				],
 				default: 'companion-sans',
 				disableAutoExpression: true, // I think this will just be confusing to know what values to provide..

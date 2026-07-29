@@ -83,7 +83,15 @@ export interface ButtonGraphicsTextDrawElement
 	text: string
 	fontsize: number
 	fontsizeAllowShrink: boolean
-	font: 'companion-sans' | 'companion-mono'
+	font:
+		| 'companion-sans'
+		| 'companion-mono'
+		| 'companion-montserrat'
+		| 'companion-cairo-play'
+		| 'companion-smooch-sans'
+		| 'companion-big-shoulders'
+		| 'companion-agdasima'
+		| 'companion-changa-one'
 	color: number
 	outlineColor: number
 	halign: HorizontalAlignment
@@ -96,7 +104,16 @@ export interface ButtonGraphicsTextElement
 	text: ExpressionOrValue<string>
 	fontsize: ExpressionOrValue<number>
 	fontsizeAllowShrink: ExpressionOrValue<boolean>
-	font: ExpressionOrValue<'companion-sans' | 'companion-mono'>
+	font: ExpressionOrValue<
+		| 'companion-sans'
+		| 'companion-mono'
+		| 'companion-montserrat'
+		| 'companion-cairo-play'
+		| 'companion-smooch-sans'
+		| 'companion-big-shoulders'
+		| 'companion-agdasima'
+		| 'companion-changa-one'
+	>
 	color: ExpressionOrValue<number>
 	outlineColor: ExpressionOrValue<number>
 	halign: ExpressionOrValue<HorizontalAlignment>
